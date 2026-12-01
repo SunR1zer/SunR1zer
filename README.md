@@ -1,15 +1,13 @@
-# Привет, я Давид 👋
+# Hi, I'm SunR1zer 👋
 
-Учусь разработке, работаю с Python и Bash/Zsh. Здесь собираю учебные проекты: от сайтов и Telegram-ботов до приложений с базой данных.
+I'm learning software development with Python and Bash/Zsh. Here I share projects built while exploring websites, Telegram bots and applications backed by a database.
 
-## Проекты
+## Projects
 
-**[Тихий час](https://github.com/SunR1zer/studio-booking-demo)** — сайт и система записи для вымышленной студии. Python, Flask и SQLite. [Описание и изображение](https://t.me/uwillrise/30).
+- **[Quiet Hour](https://github.com/SunR1zer/studio-booking-demo)** — a local booking demo for a fictional studio, built with Python, Flask and SQLite. [Project overview and screenshot (Russian)](https://t.me/uwillrise/30).
+- **[Tochka Coffee](https://github.com/SunR1zer/tochka-coffee)** — a fictional coffee shop website with a menu and demo cart, built with HTML, CSS and JavaScript. [Screenshots (Russian)](https://t.me/uwillrise/28).
+- **[Request Without Correspondence](https://github.com/SunR1zer/request-without-correspondence)** — a Telegram bot that collects project requirements, built with Python and SQLite. [Example conversation (Russian)](https://t.me/uwillrise/27).
 
-**[Точка](https://github.com/SunR1zer/tochka-coffee)** — сайт кофейни с меню и демонстрационной корзиной. HTML, CSS и JavaScript. [Изображения проекта](https://t.me/uwillrise/28).
+These are learning projects. The businesses, services and example data are fictional. Each repository explains how to run it and what its limitations are.
 
-**[Заявка без переписки](https://github.com/SunR1zer/request-without-correspondence)** — Telegram-бот для сбора требований к проекту. Python и SQLite. [Пример работы](https://t.me/uwillrise/27).
-
-Проекты учебные: заведения, услуги и примеры данных вымышлены. Запуск и ограничения описаны в каждом репозитории.
-
-[Telegram-канал](https://t.me/uwillrise) · [Сайт-визитка](https://sunr1zer.tilda.ws/) · [Связаться со мной](https://t.me/SunR1zer)
+[Telegram channel (Russian)](https://t.me/uwillrise) · [Personal website (Russian)](https://sunr1zer.tilda.ws/) · [Contact me on Telegram](https://t.me/SunR1zer)
